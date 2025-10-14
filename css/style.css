@@ -1,0 +1,348 @@
+
+body{
+    background-color: #2277DD;
+    font-size: 16px;
+    font-family: "Stoke", "Lucida Bright", " Liberation";
+}
+
+nav ul{
+    list-style-type: square;
+    line-height: 200%;
+}
+
+nav a {
+    color: #FFEE55;
+    text-decoration: none;
+    font-size: 1.1em;
+}
+
+nav a:visited{
+    color: #FFEE33;
+}
+
+header{
+    display: block;
+    margin-bottom: 1px;
+    border-bottom: solid, #FFEE55;
+}
+
+
+.menuPrincipal{
+    display: block;
+    width: 20%;
+    float: left;
+    font-family: "Karla", "Verdana", "Ubuntu";
+    font-size: 16px;
+}
+
+.ender{
+    float: right;
+    text-align: center;
+    font-size: 16px;
+     font-family: "Karla", "Verdana", "Ubuntu";
+    color: #FFEE55;
+}
+
+.imgLogo{
+    display: inline-block;
+    border-bottom: solid;
+    border-width: 2px;
+    border-color: #FFEE55;
+    
+}
+
+.apres {
+    display: flex;               
+    flex-direction: column;      
+    align-items: center;         
+    text-align: center;          
+    font-size: 16px;
+    font-family: "Stoke", "Lucida Bright", "Liberation";
+    color: #FFEE55;            
+}
+
+.tituloMat {
+    text-align: center;
+    font-size: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #FFEE55;
+    margin-bottom: 10px;
+}
+
+.listaMateriais {
+    display: flex;
+    justify-content: center;
+    width: 340px;
+    margin: 0 auto 10px auto;
+    padding: 10px 10px 10px 30px;
+    background-color: #EEEEBB;
+    color: #202020;
+    border-style: solid;
+    border-width: 3px;
+    border-color: #202020;
+    text-align: left;
+}
+
+.listaMateriais ul {
+    list-style-type: square;  
+    padding-left: 20px;
+    margin: 0;
+}
+
+.listaMateriais ul ol {
+    list-style-type: lower-alpha;
+    padding-left: 20px;
+    margin: 5px 0;
+}
+
+.listaMateriais > ul > li {
+    margin-bottom: 20px; 
+}
+
+.destaque {
+    color: red;
+    font-weight: bold;
+}
+
+.tabAcab {
+    width: auto;               
+    border-collapse: collapse; 
+    margin: 20px auto;         
+    table-layout: auto;       
+    text-align: center;        
+}
+
+.tabAcab th,
+.tabAcab td {
+    border: 2px solid black;
+    padding: 6px 12px;         
+}
+
+.tabAcab th {
+    background-color: #666666;
+    font-weight: bold;
+    color: #EEEE00;
+    text-align: center;        
+}
+
+.tabAcab td[rowspan="3"] {
+    background-color: #AAAAAA; 
+    text-align: center;
+    font-weight: bold;
+}
+
+.tabAcab td:not([rowspan]) {
+    background-color: #f5f5dc; 
+    text-align: left;           
+}
+
+.imgAcab {
+    width: 60px;
+    height: 44px;
+}
+
+.divCompras {
+  width: 550px;
+  color: #000000;
+  background-color: #FFFFCC;
+  padding: 6px 6px 15px 6px;
+  font-size: 12px;
+  margin: 20px auto;
+  border: 2px solid #000000;
+}
+
+.listaCompras {
+  width: 210px;
+  height: 180px;
+  margin-top: 2px;
+  margin-left: 10px;
+  float: right;
+}
+
+.colLabSelProd {
+  width: 230px;
+  height: 40px;
+  float: left;
+}
+
+.colSelProd {
+  width: 160px;
+  float: right;
+}
+
+.linhaProdSel {
+  width: 220px;
+  margin-bottom: 6px;
+  float: left;
+}
+
+.elemEsq {
+  display: block;
+  float: left;
+}
+
+.elemDir {
+  display: block;
+  float: right;
+}
+
+.botoes {
+  text-align: right;
+  margin: 20px 10px 0px 10px;
+}
+
+.fsEsq {
+  float: left;
+  display: inline;
+  margin: 0px;
+}
+
+.fsDir {
+  float: right;
+  display: inline;
+  margin: 0px;
+}
+
+.inpGrande {
+  width: 380px;
+}
+
+.impMedio {
+  width: 80px;
+}
+
+.impNCC {
+  width: 130px;
+}
+
+.impTelef {
+  width: 90px;
+}
+
+.impEnder {
+  width: 180px;
+  height: 50px;
+}
+
+.numDD {
+  width: 30px;
+}
+
+.numQD {
+  width: 50px;
+}
+
+.divLinha {
+  width: 500px;
+  margin-bottom: 6px;
+}
+
+.colLabCrd {
+  width: 260px;
+  height: 40px;
+  float: left;
+}
+
+.colPri {
+  float: left;
+  display: block;
+  width: 90px;
+}
+
+.colPriCompras {
+  float: left;
+  display: block;
+  width: 86px;
+}
+
+.colPriPag {
+  float: left;
+  display: block;
+  width: 250px;
+}
+
+.listaMateriais a {
+  text-decoration: none;
+  color: #303030;
+  font-weight: bold;
+}
+
+.listaMateriais a:visited {
+  color: #303030;
+}
+
+.listaMateriais a:hover {
+  color: #FFEE55; 
+  text-decoration: underline;
+}
+
+.popup-content {
+  background-color: #FFFFCC; 
+  border: 2px solid #FFEE55; 
+  color: #202020;
+}
+
+.popup-close {
+  color: #FFEE55; 
+}
+
+.popup-preco {
+  color: red;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.btn-fechar {
+  background-color: #2277DD;
+  color: #FFEE55;
+  font-weight: bold;
+  border: 1px solid #FFEE55;
+  padding: 6px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn-fechar:hover {
+  background-color: #0055aa;
+  color: white;
+}
+
+.menuTab {
+  height: 40px;
+}
+
+.tabAcab a {
+  text-decoration: none;
+  color: #303030;
+  font-weight: bold;
+}
+
+.tabAcab a:visited {
+  color: #303030;
+}
+
+.tabAcab a:hover {
+  color: #FFEE55;
+  text-decoration: underline;
+}
+
+/* Estilo da descrição */
+.descricao {
+  background-color: #FFFFCC;
+  text-align: center;
+  vertical-align: top;
+  padding: 10px;
+  width: 200px;
+}
+
+.descricao img {
+  width: 120px;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+.marca {
+  background-color: #AAAAAA;
+  font-weight: bold;
+  text-align: center;
+}

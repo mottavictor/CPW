@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Pedidos</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Karla&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Stoke&display=swap" />
+  <script defer src="../js/pedidos.js"></script>
+  <style>
+    .fsDir select {
+      width: 100%;
+      margin-bottom: 10px;
+    }
+    .comprarWrapper {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 10px;
+    }
+    .botaoComprar {
+      width: 120px;
+      padding: 5px 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="imgLogo">
+      <img src="../Imagens/LogoChiqueEletricoTopo.png" alt="Logo topo" />
+    </div>
+    <div class="ender">
+      <address>
+        Rua Chique Chique, 123 <br />
+        Tel: (21) 91234-4321 <br />
+        contato@chiqueeletrico.com.br
+      </address>
+    </div>
+  </header>
+
+  <nav class="menuPrincipal">
+    <ul>
+      <li><a href="ChiqueEletricoexercicio2.html" target="_self">Apresentação</a></li>
+      <li><a href="Materiais.html" target="_parent">Materiais</a></li>
+      <li><a href="Acabamentos.html" target="_parent">Acabamentos</a></li>
+      <li><a href="Pedidos.html" target="_parent">Pedidos</a></li>
+    </ul>
+  </nav>
+
+  <section>
+    <div class="divCompras">
+      <form>
+        <fieldset class="fsEsq">
+          <legend>Identificação</legend>
+          <div class="divLinha">
+            <label class="colPri" for="nome">Nome:</label>
+            <input type="text" id="nome" class="inpGrande" />
+          </div>
+          <div class="divLinha">
+            <label class="colPri" for="email">E-mail:</label>
+            <input type="email" id="email" class="inpGrande" />
+          </div>
+          <div class="divLinha">
+            <label class="colPri" for="endereco">Endereço:</label>
+            <textarea id="endereco" class="impEnder"></textarea>
+          </div>
+          <div class="divLinha">
+            <label class="colPri" for="telefone">Telefone:</label>
+            <input type="tel" id="telefone" class="impTelef" />
+            <label class="colPri" for="celular">Celular:</label>
+            <input type="tel" id="celular" class="impTelef" />
+          </div>
+          <div class="divLinha">
+            <label class="colPri">Gênero:</label>
+            <input type="radio" name="genero" />Mas
+            <input type="radio" name="genero" />Fem
+            <input type="radio" name="genero" />Outro
+          </div>
+          <div class="divLinha">
+            <label class="colPri">Nascimento:</label>
+            <input type="number" class="numDD" placeholder="dd" />
+            <input type="number" class="numDD" placeholder="mm" />
+            <input type="number" class="numQD" placeholder="aaaa" />
+          </div>
+        </fieldset>
+
+        <fieldset class="fsDir">
+          <legend>Seleção de Produtos e Pagamento</legend>
+          <div class="divLinha">
+            <select id="produtos" class="colSelProd">
+              <option value="">Selecione um produto...</option>
+              <optgroup label="Acabamento Stylus">
+                <option value="Placa 4x4">Placa 4x4</option>
+                <option value="Tomada">Tomada</option>
+                <option value="Interruptor">Interruptor</option>
+              </optgroup>
+              <optgroup label="Acabamento Slim">
+                <option value="Placa 4x2">Placa 4x2</option>
+                <option value="Módulo Tomada">Módulo Tomada</option>
+                <option value="Módulo Interruptor">Módulo Interruptor</option>
+              </optgroup>
+              <optgroup label="Cabo Flexível">
+                <option value="Sil Preto 2,5mm (100m)">Sil Preto 2,5mm (100m)</option>
+                <option value="Cobrecom Azul 2,5mm (100m)">Cobrecom Azul 2,5mm (100m)</option>
+                <option value="Sil verde 2,5mm (50m)">Sil verde 2,5mm (50m)</option>
+              </optgroup>
+              <optgroup label="Terminais Ilhós">
+                <option value="2,5mm (200 peças)">2,5mm (200 peças)</option>
+                <option value="4mm (100 peças)">4mm (100 peças)</option>
+              </optgroup>
+              <optgroup label="Conduíte">
+                <option value="Plastilit 1/2&quot; 25m">Plastilit 1/2" 25m</option>
+                <option value="Plastilit 3/4&quot; 50m">Plastilit 3/4" 50m</option>
+              </optgroup>
+            </select>
+          </div>
+
+          <div class="divLinha comprarWrapper">
+            <input type="button" value="Comprar" class="botaoComprar" onclick="comprarProduto()" />
+            <textarea class="listaCompras" id="listaCompras" readonly></textarea>
+          </div>
+
+          <fieldset>
+            <legend>Cartão</legend>
+            <div class="divLinha">
+              <label class="colPriPag">Bandeira:</label>
+              <input type="radio" name="bandeira" />Visa
+              <input type="radio" name="bandeira" />Master
+              <input type="radio" name="bandeira" />Elo
+            </div>
+            <div class="divLinha">
+              <label class="colLabCrd">Validade:</label>
+              <input type="number" class="numDD" placeholder="MM" />
+              <input type="number" class="numQD" placeholder="AAAA" />
+            </div>
+            <div class="divLinha">
+              <label class="colLabCrd" for="numCartao">Número:</label>
+              <input type="text" id="numCartao" class="impNCC" />
+            </div>
+            <div class="divLinha">
+              <label class="colLabCrd" for="valor">Valor R$</label>
+              <input type="text" id="valor" readonly />
+            </div>
+          </fieldset>
+        </fieldset>
+
+        <div class="botoes">
+          <input type="submit" value="Enviar" />
+          <input type="reset" value="Limpar" />
+        </div>
+      </form>
+    </div>
+  </section>
+</body>
+</html>

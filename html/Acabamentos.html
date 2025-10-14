@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="../css/style.css">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=karla">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=stoke">
+    </head>   
+    <body>
+        <header>
+            <div class="imgLogo">
+                <img src="../Imagens/LogoChiqueEletricoTopo.png" alt="Logo topo">
+            </div>
+            <div class="ender">
+                <address>
+                    Rua Chique Chique, 123 <br>
+                    Tel: (21) 91234-4321 <br>
+                    contato@chiqueeletrico.com.br
+                </address>
+            </div>
+        </header>
+
+        <nav class="menuPrincipal">
+            <ul>
+                <li><a href="ChiqueEletricoexercicio2.html" target="_self">Apresentação</a></li>
+                <li><a href="Materiais.html" target="_parent">Materiais</a></li>
+                <li><a href="Acabamentos.html" target="_parent">Acabamentos</a></li>
+                <li><a href="Pedidos.html" target="_parent">Pedidos</a></li>
+            </ul>
+        </nav>
+
+        <section>
+            <table class="tabAcab">
+                <thead>
+                <tr>
+                    <th colspan="3">Acabamentos</th>
+                </tr>
+                <tr>
+                    <th>Marca/Linha</th>
+                    <th class="menuTab">Produto</th>
+                    <th>Descrição</th>
+                </tr>
+                </thead>
+                <tbody>
+                <!-- ILUMI/STYLUS -->
+                <tr>
+                    <td rowspan="3" class="marca">Ilumi/Stylus</td>
+                    <td><a href="#" onclick="mostrarDescricao('stylus_placa')">Placa 4x4</a></td>
+                    <td rowspan="6" id="colunaDescricao" class="descricao">
+                    <img src="../Imagens/vazio_150.png" alt="Imagem vazia" id="imgDescricao" />
+                    <div id="infoDescricao"></div>
+                    </td>
+                </tr>
+                <tr>
+                    <td><a href="#" onclick="mostrarDescricao('stylus_tomada')">Tomada</a></td>
+                </tr>
+                <tr>
+                    <td><a href="#" onclick="mostrarDescricao('stylus_interruptor')">Interruptor</a></td>
+                </tr>
+
+                <!-- ILUMI/SLIM -->
+                <tr>
+                    <td rowspan="3" class="marca">Ilumi/Slim</td>
+                    <td><a href="#" onclick="mostrarDescricao('slim_placa')">Placa 4x2</a></td>
+                </tr>
+                <tr>
+                    <td><a href="#" onclick="mostrarDescricao('slim_tomada')">Módulo Tomada</a></td>
+                </tr>
+                <tr>
+                    <td><a href="#" onclick="mostrarDescricao('slim_interruptor')">Módulo Interruptor</a></td>
+                </tr>
+                </tbody>
+            </table>
+        </section>
+        <script src="../js/acabamentos.js"></script>
+    </body>
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="../css/style.css">
+    <title>Materiais</title>
+</head>
+    <body>
+        <header>
+            <div class="imgLogo">
+                <img src="../Imagens/LogoChiqueEletricoTopo.png" alt="Logo topo">
+            </div>
+            <div class="ender">
+                <address>
+                    Rua Chique Chique, 123 <br>
+                    Tel: (21) 91234-4321 <br>
+                    contato@chiqueeletrico.com.br
+                </address>
+            </div>
+        </header>
+
+        <nav class="menuPrincipal">
+            <ul>
+                <li><a href="ChiqueEletricoexercicio2.html" target="_self">Apresentação</a></li>
+                <li><a href="Materiais.html" target="_parent">Materiais</a></li>
+                <li><a href="Acabamentos.html" target="_parent">Acabamentos</a></li>
+                <li><a href="Pedidos.html" target="_parent">Pedidos</a></li>
+            </ul>
+        </nav>
+
+        <h3 class="tituloMat">Materiais Elétricos</h3>
+
+        <section class="listaMateriais">
+  <ul>
+    <li>
+      Cabo Flexível:
+      <ol type="a">
+        <li>
+          <a href='#' onclick='abrirPopup(
+            "Cabo Flexível - Sil Preto 2,5mm 100m",
+            "Marca: Sil<br>Cor: Preto<br>Bitola: 2,5mm<br>Comprimento: 100m",
+            "../Imagens/SilPreto2p5_150.jpg",
+            "R$ 200,00")'>Sil preto 2,5mm 100m</a>
+        </li>
+        <li>
+          <a href='#' onclick='abrirPopup(
+            "Cabo Flexível - Cobrecom Azul 2,5mm 100m",
+            "Marca: Cobrecom<br>Cor: Azul<br>Bitola: 2,5mm<br>Comprimento: 100m",
+            "../Imagens/CobrecomAzul2p5_150.jpg",
+            "R$ 190,00")'>Cobrecom azul 2,5mm 100m</a>
+        </li>
+        <li>
+          <a href='#' onclick='abrirPopup(
+            "Cabo Flexível - Sil Verde 2,5mm 50m",
+            "Marca: Sil<br>Cor: Verde<br>Bitola: 2,5mm<br>Comprimento: 50m",
+            "../Imagens/SilVerde2p5_150.jpg",
+            "R$ 150,00")'>Sil verde 2,5mm 50m</a>
+        </li>
+      </ol>
+    </li>
+
+    <li>
+      Terminais Ilhós:
+      <ol type="a">
+        <li>
+          <a href='#' onclick='abrirPopup(
+            "Terminais Ilhós - 2,5mm 200 peças",
+            "Tipo: Ilhós<br>Tamanho: 2,5mm<br>Quantidade: 200 peças",
+            "../Imagens/TermIlhos2p5_150.jpg",
+            "R$ 30,00")'>2,5mm 200 peças</a>
+        </li>
+        <li>
+          <a href='#' onclick='abrirPopup(
+            "Terminais Ilhós - 4mm 100 peças",
+            "Tipo: Ilhós<br>Tamanho: 4mm<br>Quantidade: 100 peças",
+            "../Imagens/TermIlhos4_150.jpg",
+            "R$ 20,00")'>4mm 100 peças</a>
+        </li>
+      </ol>
+    </li>
+
+    <li>
+      Conduíte:
+      <ol type="a">
+        <li>
+          <a href='#' onclick='abrirPopup(
+            "Conduíte - 1/2\" 25m",
+            "Marca: Plastilit<br>Diâmetro: 1/2\"<br>Comprimento: 25 metros",
+            "../Imagens/Plastlit1b2_150.jpg",
+            "R$ 50,00")'>1/2" 25m</a>
+        </li>
+        <li>
+          <a href='#' onclick='abrirPopup(
+            "Conduíte - 3/4\" 25m",
+            "Marca: Plastilit<br>Diâmetro: 3/4\"<br>Comprimento: 25 metros",
+            "../Imagens/Plastlit3b4_150.jpg",
+            "R$ 100,00")'>3/4" 25m</a>
+        </li>
+      </ol>
+    </li>
+  </ul>
+</section>
+
+
+        <div id="popup" style="display:none;" class="popup">
+        <div class="popup-content">
+            <span class="popup-close" onclick="fecharPopup()">×</span>
+            <h2 id="popupTitulo"></h2>
+            <p id="popupTexto"></p>
+            <img id="popupImagem" src="" alt="Imagem Produto" class="popup-img"/>
+            <p id="popupPreco" class="popup-preco"></p>
+            <button onclick="fecharPopup()" class="btn-fechar">Fechar</button>
+        </div>
+        </div>
+
+        <script src="../js/materiais.js"></script>
+    </body>
+</html>
